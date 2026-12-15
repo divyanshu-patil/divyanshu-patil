@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draws assets/readme/stats.svg from live GitHub data. Stdlib only; run daily by .github/workflows/stats.yml.
+"""Draws assets/readme/stats.svg and btn-views.svg from live data. Stdlib only; run daily by .github/workflows/stats.yml.
 
     GH_TOKEN=$(gh auth token) python3 scripts/stats.py
     python3 scripts/stats.py --test
@@ -141,12 +141,32 @@ def render(data):
 """
 
 
+def fetch_views():
+    """Total profile views. This endpoint only reads; loading the badge in the README is what counts a visit."""
+    req = urllib.request.Request(f"https://hits.sh/api/urns/github.com/{USER}", headers={"User-Agent": "readme-stats"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return int(json.load(r)["total"])
+
+
+def render_views(n):
+    """Same geometry as the pills drawn by buttons() in assets/readme/source/build.py."""
+    label = f"{n:,} view" + "s" * (n != 1)
+    w = round(84 + width(label, 26) + 28)
+    eye = (f'<path d="M29 36C34 28 39 25 44 25S54 28 59 36C54 44 49 47 44 47S34 44 29 36Z" fill="none" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>'
+           f'<circle cx="44" cy="36" r="5.5" fill="{INK}"/>')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="72" viewBox="0 0 {w} 72" role="img" aria-labelledby="t"><title id="t">{label}</title>'
+            f'<rect width="{w}" height="72" rx="36" fill="{CREAM}"/>{eye}{text(label, 78, 45, 26)}</svg>\n')
+
+
 def test():
     import xml.dom.minidom
     assert longest_streak([1, 1, 0, 3, 1, 2, 0]) == 3 and longest_streak([]) == 0
     empty = {"merged": {"issueCount": 0}, "user": {"repositories": {"nodes": []}, "contributionsCollection": {"contributionCalendar": {
         "totalContributions": 0, "weeks": [{"contributionDays": [{"date": "2026-01-04", "contributionCount": 0}]}] * 2}}}}
     xml.dom.minidom.parseString(render(empty))  # a brand new account still draws
+    for n in (0, 1, 279, 1234567):
+        xml.dom.minidom.parseString(render_views(n))
+    assert "1 view<" in render_views(1) and "1,234,567 views" in render_views(1234567)
     print("ok")
 
 
@@ -155,3 +175,7 @@ if __name__ == "__main__":
         test()
     else:
         (ROOT / "assets/readme/stats.svg").write_text(render(fetch()))
+        try:
+            (ROOT / "assets/readme/btn-views.svg").write_text(render_views(fetch_views()))
+        except (OSError, ValueError, KeyError) as e:
+            print(f"::warning::views pill not updated, keeping the last one: {e}")

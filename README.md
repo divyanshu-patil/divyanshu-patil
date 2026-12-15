@@ -5,11 +5,10 @@
 <p align="center">
   <a href="https://x.com/okkdiv"><img src="./assets/readme/btn-x.svg" height="44" alt="X: @okkdiv"></a>&nbsp;
   <a href="https://www.linkedin.com/in/divyanshupatil"><img src="./assets/readme/btn-linkedin.svg" height="44" alt="LinkedIn: divyanshupatil"></a>&nbsp;
-  <a href="mailto:work.divyanshupatil@gmail.com"><img src="./assets/readme/btn-email.svg" height="44" alt="Email work.divyanshupatil@gmail.com"></a>
-</p>
-
-<p align="center">
-  <img src="https://hits.sh/github.com/divyanshu-patil.svg?style=for-the-badge&label=Profile%20Views&color=0A66C2" alt="Profile views">
+  <a href="mailto:work.divyanshupatil@gmail.com"><img src="./assets/readme/btn-email.svg" height="44" alt="Email work.divyanshupatil@gmail.com"></a>&nbsp;
+  <img src="./assets/readme/btn-views.svg" height="44" alt="Profile views">
+  <!-- Counts each visit. The pill above shows the total, redrawn by .github/workflows/stats.yml -->
+  <img src="https://hits.sh/github.com/divyanshu-patil.svg?style=for-the-badge&label=Profile%20Views&color=0A66C2" width="1" height="1" alt="">
 </p>
 
 I'm a mobile engineer at **Intellobyte**, where I've published two apps as the only mobile developer. The part of React Native I like most is the part under the JavaScript: Fabric components, C++ shadow nodes and native modules.
