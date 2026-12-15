@@ -1,131 +1,73 @@
-<div align="center">
-
-# Hey, I'm Divyanshu 😼
-
-<a href="https://github.com/divyanshu-patil">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=React+Native+Developer;Open+Source+Contributor;Native+Modules+%7C+C%2B%2B+%7C+Kotlin+%7C+Swift;cats+n'+code" alt="Typing SVG" />
-</a>
-
-<p>
-  <a href="https://www.linkedin.com/in/divyanshupatil"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:work.divyanshupatil@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://hits.sh/github.com/divyanshu-patil.svg?style=for-the-badge&label=Profile%20Views&color=0A66C2" alt="Profile views" />
+<p align="center">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Divyanshu Patil. React Native, all the way down. A doodle cat sits on an exploded app made of four layers: JavaScript, Fabric, C++ / JSI, Kotlin + Swift.">
 </p>
 
-</div>
+<p align="center">
+  <a href="https://x.com/okkdiv"><img src="./assets/readme/btn-x.svg" height="44" alt="X: @okkdiv"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/divyanshupatil"><img src="./assets/readme/btn-linkedin.svg" height="44" alt="LinkedIn: divyanshupatil"></a>&nbsp;
+  <a href="mailto:work.divyanshupatil@gmail.com"><img src="./assets/readme/btn-email.svg" height="44" alt="Email work.divyanshupatil@gmail.com"></a>
+</p>
 
----
+I'm a mobile engineer at **Intellobyte**, where I've published two apps as the only mobile developer. The part of React Native I like most is the part under the JavaScript: Fabric components, C++ shadow nodes and native modules.
 
-## 👨‍💻 About Me
+I'm also studying AI & Data Science at DY Patil College of Engineering in Pune, where I'm president of IASC and a Google Student Ambassador.
 
-- 📱 Mobile engineer at **Intellobyte**, the sole mobile dev on a subscription wellness app, **shipped to the App Store and Google Play**
-- 🧩 I like the hard layer of React Native: **New Architecture, Fabric, C++ shadow nodes and native modules**
-- 🌍 Active open source contributor to **Rocket.Chat, Mattermost and the React Native CLI**
-- 🎓 B.Tech in AI & Data Science at DY Patil College of Engineering, Akurdi (CGPA 8.91)
-- 🏛️ President of **IASC** and **Google Student Ambassador**, running campus Gemini AI initiatives
-- 🏆 Hackathon finalist: **Agritech 2026, Jaipur Cybrathon 2026, SunHacks 2k26**
-- 📍 Pune, India
+## Open source
 
----
+| Project | What I worked on | Status |
+|---|---|---|
+| [**react-native-community/cli**](https://github.com/react-native-community/cli) | Stopped `getBuildSettings()` pointing iOS builds at the wrong target | [Merged](https://github.com/react-native-community/cli/pull/2801) |
+| [**mattermost-mobile**](https://github.com/mattermost/mattermost-mobile) | Themed Android icons, readable copy-code button, header emoji alignment | Merged: [icons](https://github.com/mattermost/mattermost-mobile/pull/9831), [button](https://github.com/mattermost/mattermost-mobile/pull/9784), [emoji](https://github.com/mattermost/mattermost-mobile/pull/9813) |
+| [**Rocket.Chat**](https://github.com/RocketChat/Rocket.Chat) | Link validation in the message composer | [Merged](https://github.com/RocketChat/Rocket.Chat/pull/37573) |
+| [**Rocket.Chat.ReactNative**](https://github.com/RocketChat/Rocket.Chat.ReactNative) | Apple Watch quick replies, home screen quick actions, optimistic reactions | In review: [watch](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/6957), [actions](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/6902), [reactions](https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/7025) |
 
-## 🌱 Open Source
+## Projects
 
-| Project | What I did |
-|---|---|
-| [**react-native-community/cli**](https://github.com/react-native-community/cli) | Fixed a `getBuildSettings()` bug that pointed iOS builds at the wrong target. Merged into the CLI used by millions of RN developers. |
-| [**Rocket.Chat.ReactNative**](https://github.com/RocketChat/Rocket.Chat.ReactNative) | Shipped image pasting, quick actions, optimistic UI over WebSocket and Apple Watch quick replies. Added a REST endpoint so the app shows readable command text instead of raw i18n keys. |
-| [**mattermost-mobile**](https://github.com/mattermost/mattermost-mobile) | Fixed copy-code button contrast across all 5 themes and an Android-only header emoji misalignment. Opened a PR for Android 13+ Material You themed icons. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/divyanshu-patil/blooby"><img src="./assets/readme/cover-blooby.svg" width="100%" alt="Blooby, a mascot animation studio"></a>
+      <p>Build a mascot, animate it and export it to Lottie, GIF or React Native. 103 users and 161 projects so far, with no marketing.<br><a href="https://blooby-editor.vercel.app">Open the editor</a> · <a href="https://github.com/divyanshu-patil/blooby">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/divyanshu-patil/react-native-typerich"><img src="./assets/readme/cover-typerich.svg" width="100%" alt="TypeRich, a TextInput that takes images"></a>
+      <p>A drop-in <code>TextInput</code> with image pasting, Gboard stickers and live markdown, built on C++ shadow nodes. Peaked at 791 weekly downloads.<br><a href="https://www.npmjs.com/package/react-native-typerich">npm</a> · <a href="https://github.com/divyanshu-patil/react-native-typerich">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/divyanshu-patil/sailors"><img src="./assets/readme/cover-sailors.svg" width="100%" alt="Sailors, a public speaking coach"></a>
+      <p>An iOS coach that turns rough notes into a script, then drills you on it daily. Local-first, so it works offline.<br><a href="https://github.com/divyanshu-patil/sailors">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/divyanshu-patil/react-native-spoiler-text"><img src="./assets/readme/cover-spoiler.svg" width="100%" alt="Spoiler Text, tap to reveal"></a>
+      <p>Telegram-style hidden text for React Native, with a particle burst when you tap it. Experimental, Android only for now.<br><a href="https://github.com/divyanshu-patil/react-native-spoiler-text">Code</a></p>
+    </td>
+  </tr>
+</table>
 
----
+**Also built**
 
-## 🚀 Featured Projects
+- [**PhaserKit**](https://github.com/divyanshu-patil/Kiro-Phaserkit): a component toolkit for Phaser 4, in the way drei is for three.js. [Try the playground](https://phaserkit-docs.vercel.app).
+- [**PEIP**](https://github.com/divyanshu-patil/Sunhacks2k26): self-hosted agents that mine a repo's commit history for engineering risk. SunHacks 2k26 finalist.
+- **SAMPATI**: real satellite elevation data as interactive 3D terrain, with an AI agent driving the map.
 
-### 📦 [react-native-typerich](https://github.com/divyanshu-patil/react-native-typerich)
-A drop-in `TextInput` replacement with **live markdown preview, native image pasting and Gboard sticker support**. Built solo with custom C++ shadow nodes and native modules on iOS and Android. **791 peak weekly npm downloads.**
+**Hackathons:** won the iMocha track at CodeApex 2026. Finalist at Agritech 2026, Jaipur Cybrathon 2026 and SunHacks 2k26.
 
-`TypeScript` `C++` `Objective-C++` `Kotlin`
+<p align="center">
+  <img src="./assets/readme/games.svg" width="100%" alt="Lately, I'm building games.">
+</p>
 
-### 🫥 [react-native-spoiler-text](https://github.com/divyanshu-patil/react-native-spoiler-text)
-Telegram-style spoiler effect for React Native, with particle burst animations and configurable blur.
+## Stats
 
-`Kotlin` `React Native`
+<p align="center">
+  <img src="./assets/readme/stats.svg" width="100%" alt="GitHub activity over the last 12 months: contributions, merged pull requests, longest streak, active days, a weekly bar chart and top languages. Redrawn from live data every six hours.">
+</p>
 
-### 🫧 [blooby](https://github.com/divyanshu-patil/blooby)
-A full-fledged mascot animator in the style of Grok's bot.
+## Stack
 
-`TypeScript`
+<p align="center">
+  <img src="./assets/readme/stack.svg" width="100%" alt="App: React Native, Expo, TypeScript, Next.js. Native: C++, Kotlin, Swift, Objective-C++. Server: Node.js, FastAPI, Postgres, Supabase. Also: Godot, Phaser 4, RevenueCat, Docker.">
+</p>
 
-### 🎙️ Sailors, AI Speech Rehearsal App
-A local-first Expo app with background sync for low-connectivity use. It is backed by a provider-agnostic FastAPI proxy (retries, tier-based rate limiting) that turns rough notes into a spoken script.
-
-`React Native` `Expo` `FastAPI` `Supabase`
-
-### 🛰️ SAMPATI, Tactical 3D Mapping Platform
-A Turborepo monorepo that renders real satellite elevation data as interactive 3D terrain, with an AI agent driving markers, routes and the camera over a live WebSocket.
-
-`Next.js` `React Three Fiber` `WebSockets` `FastAPI`
-
-### 🤖 [Sunhacks2k26](https://github.com/divyanshu-patil/Sunhacks2k26)
-SunHacks 2k26 finalist. A self-hosted, multi-agent AI system that connects to your GitHub or GitLab repository.
-
----
-
-## 🛠️ Tech Stack
-
-**Mobile**
-
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![RevenueCat](https://img.shields.io/badge/RevenueCat-F25A5A?style=for-the-badge&logo=revenuecat&logoColor=white)
-
-**Frontend**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-
-**Backend & Tools**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS_S3-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=divyanshu-patil&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyanshu-patil&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=divyanshu-patil&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=divyanshu-patil&theme=tokyo-night&hide_border=true" alt="Contribution graph" />
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-I'm always up for talking React Native internals, native modules or open source. If you're building something interesting, say hi.
-
-<div align="center">
-
-📫 **work.divyanshupatil@gmail.com**
-
-*Thanks for stopping by, and pet a cat today. 🐈*
-
-</div>
+Building something with React Native internals, native modules or games? [Say hi](mailto:work.divyanshupatil@gmail.com).
