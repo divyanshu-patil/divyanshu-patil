@@ -8,6 +8,10 @@
   <a href="mailto:work.divyanshupatil@gmail.com"><img src="./assets/readme/btn-email.svg" height="44" alt="Email work.divyanshupatil@gmail.com"></a>
 </p>
 
+<p align="center">
+  <img src="https://hits.sh/github.com/divyanshu-patil.svg?style=for-the-badge&label=Profile%20Views&color=0A66C2" alt="Profile views">
+</p>
+
 I'm a mobile engineer at **Intellobyte**, where I've published two apps as the only mobile developer. The part of React Native I like most is the part under the JavaScript: Fabric components, C++ shadow nodes and native modules.
 
 I'm also studying AI & Data Science at DY Patil College of Engineering in Pune, where I'm president of IASC and a Google Student Ambassador.
